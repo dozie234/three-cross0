@@ -1,0 +1,194 @@
+@media(max-width:768px){
+ nav{
+  display: flex;
+  height: 55px;
+}
+.icon{
+  width: 25px;
+  height: 30px;
+  margin-left: 10px;
+  margin-top: 5px;
+  
+}
+.logo{
+  width: 70px;
+  height: 45px;
+  margin-top: 5px;
+  margin-left: 3px;
+}
+.logo-con{
+  margin-right: 170px;
+}
+#home{
+   margin-top: 13px;
+   font-size: 20px;
+}
+header{
+  background-image: url(../image/str.jpg);
+   height:300px;
+   font-weight: bold;
+}
+header div{
+  margin-bottom: 100px;
+}
+header div h2{
+  color: white;
+  text-align: center;
+}
+
+
+.logo2{
+  width: 100px;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 2fr));
+    gap:5px;
+}
+.grids img{
+  width: 130px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.grids p{
+   margin-left: 10px;
+}
+.grids button{
+  margin-left: 5px;
+  border: none;
+  background-color: green;
+  color: white;
+  font-size: 13px;
+  width: 100px;
+  border-radius: 2px;
+}
+.grids button:active{
+  opacity: 0.7;
+}
+
+
+   .login-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  text-align: center;
+  color: black;
+  margin-top: 20px;
+}
+
+.h {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: black;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: black;
+}
+
+#togglePassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: black;
+}
+
+.b {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: green;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.b:hover {
+  background: green;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color:green;
+  text-decoration: none;
+}
+span{
+  color: white;
+  font-size: 16px;
+}
+#fade img{
+  width: 320px;
+  height: 250px;
+  object-fit: cover;
+  
+}
+.contain{
+  width: 320px;
+}.contact {
+  background: #000; /* black background */
+  text-align: center;
+  padding: 50px 20px;
+  color: #fff;
+  width: 320px;
+}
+
+.contact h2 {
+  font-size: 17px;
+  margin-bottom: 25px;
+  color: #00ff88; /* neon green accent */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.contact-icons a {
+  font-size: 17px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.05); /* subtle transparent */
+  padding: 5px;
+  border-radius: 10%;
+  transition: 0.3s;
+  border: 2px solid #00ff88; /* green glow border */
+}
+
+.contact-icons a:hover {
+  background: #00ff88; /* green glow hover */
+  color: #000;
+  transform: scale(1.15);
+  box-shadow: 0 0 15px #00ff88;
+}
+}
